@@ -1,0 +1,6 @@
+issue,records_or_fields,treatment
+Exact duplicate rows,6,Removed exact duplicate records.
+Missing source,15,Retained as unknown; no channel inferred.
+Missing first reply time,236,Retained as missing and counted as no recorded reply.
+Inconsistent work-mode labels,9,Normalized capitalization and On-site spelling.
+Date stored as text,1,Parsed applied_on as datetime.
